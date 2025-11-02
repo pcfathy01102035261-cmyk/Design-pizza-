@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Food Order Dashboard</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+  <div class="container">
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <div class="menu-icons">
+        <i class="fa-solid fa-book-open active"></i>
+        <i class="fa-solid fa-user"></i>
+        <i class="fa-solid fa-clipboard-list"></i>
+        <i class="fa-solid fa-gear"></i>
+        <i class="fa-solid fa-envelope"></i>
+        <i class="fa-solid fa-chart-pie"></i>
+      </div>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main">
+      <div class="header">
+        <div>
+          <p class="hello">Hello John</p>
+          <h2>Welcome Back</h2>
+        </div>
+        <div class="search-box">
+          <i class="fa-solid fa-magnifying-glass"></i>
+          <input type="text" placeholder="Search">
+        </div>
+      </div>
+
+      <!-- Banner -->
+      <section class="banner">
+        <div class="banner-text">
+          <h1>Make Your First Order and Get <span>50% Off</span></h1>
+          <p>In publishing and graphic design, Lorem ipsum is a placeholder text commonly used to demonstrate the visual form of a document or a typeface without.</p>
+          <button class="order-btn">Order Now</button>
+        </div>
+        <img src="hero.png" alt="Pizza">
+      </section>
+
+      <!-- Menu -->
+      <section class="menu">
+        <div class="menu-header">
+          <h3>Our Menu</h3>
+          <div class="menu-categories">
+            <button class="active"><i class="fa-solid fa-pizza-slice"></i> Pizza</button>
+            <button><i class="fa-solid fa-burger"></i> Burger</button>
+            <button><i class="fa-solid fa-french-fries"></i> Fries</button>
+            <button><i class="fa-solid fa-box"></i> Pack</button>
+            <a href="#" class="see-all">See All</a>
+          </div>
+        </div>
+
+        <div class="menu-items">
+          <div class="menu-card">
+            <img src="pizza.png" alt="Pizza">
+            <div class="menu-info">
+              <h4>Pizza with Peperoni</h4>
+              <p>14-20 minutes</p>
+              <span>$12</span>
+            </div>
+            <button class="add-btn"><i class="fa-solid fa-plus"></i></button>
+          </div>
+
+          <div class="menu-card">
+            <img src="pizza.png" alt="Pizza">
+            <div class="menu-info">
+              <h4>Pizza with Cheese</h4>
+              <p>16-25 minutes</p>
+              <span>$14</span>
+            </div>
+            <button class="add-btn"><i class="fa-solid fa-plus"></i></button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Right Sidebar -->
+    <aside class="right">
+      <div class="profile">
+        <img src="john.png" alt="Profile">
+        <div>
+          <h4>John Smith</h4>
+        </div>
+        <i class="fa-regular fa-bell"></i>
+      </div>
+
+      <div class="card">
+        <p>Universal Card</p>
+        <h3>5214 4587 9658 1452</h3>
+        <div class="card-footer">
+          <span>John Smith</span>
+          <span>12/24</span>
+        </div>
+      </div>
+
+      <div class="order-menu">
+        <div class="order-header">
+          <h4>Order Menu</h4>
+          <a href="#">See All</a>
+        </div>
+
+        <div class="order-item">
+          <img src="food.png" alt="">
+          <div class="order-info">
+            <h5>Pizza with Mushrooms</h5>
+            <p>8 inch</p>
+            <span>$12</span>
+          </div>
+          <div class="order-count">
+            <button>-</button>
+            <span>01</span>
+            <button>+</button>
+          </div>
+        </div>
+
+        <div class="order-item">
+          <img src="food.png" alt="">
+          <div class="order-info">
+            <h5>Meat with Potato</h5>
+            <p>Extra tomato</p>
+            <span>$40</span>
+          </div>
+          <div class="order-count">
+            <button>-</button>
+            <span>01</span>
+            <button>+</button>
+          </div>
+        </div>
+
+        <div class="total">
+          <p>Total Price</p>
+          <h3>$52.00</h3>
+        </div>
+
+        <button class="checkout-btn">Checkout</button>
+      </div>
+    </aside>
+  </div>
+</body>
+</html>
