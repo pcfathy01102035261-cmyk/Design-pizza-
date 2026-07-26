@@ -1,4 +1,4 @@
-# Food Order Dashboard
+# BiteBoard
 
 Small food ordering dashboard layout with a sidebar, menu cards, and order summary.
 
