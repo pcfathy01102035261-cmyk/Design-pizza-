@@ -3,7 +3,7 @@
 Food dashboard layout with a sidebar, menu cards, and an order summary.
 
 ## Preview
-Add a screenshot of the dashboard here.
+![Dashboard Screenshot](assets/screenshots/desktop.png)
 
 ## Description
 A compact food ordering interface built around a clean dashboard layout.
