@@ -1,13 +1,22 @@
 # BiteBoard
 
-Small food ordering dashboard layout with a sidebar, menu cards, and order summary.
+Food dashboard layout with a sidebar, menu cards, and an order summary.
 
-## What is here
-- Main dashboard area
-- Menu cards for featured items
-- Right-side panel for profile and checkout details
+## Preview
+Add a screenshot of the dashboard here.
 
-## Notes
-- Built with HTML and CSS only
-- Responsive behavior added for smaller screens
-- Images and layout are kept lightweight for easy browsing
+## Description
+A compact food ordering interface built around a clean dashboard layout.
+
+## Technologies
+- HTML
+- CSS
+- Font Awesome
+
+## Live Demo
+- Add your deployed link here
+
+## Files
+- `index.html`
+- `styles.css`
+- `README.md`
